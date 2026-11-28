@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Moustafa Mersal | Onion Club Brand</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Pinterest Widget Script -->
+    <script async defer src="//assets.pinterest.com/js/pinit.js"></script>
     <style>
         * {
             margin: 0;
@@ -139,7 +141,6 @@
             border-top: 1px solid #e0dbd5;
         }
 
-        /* عناوين الأقسام */
         .section-title {
             font-size: 1.4rem;
             font-weight: 400;
@@ -246,12 +247,12 @@
             transform: scale(1.1);
         }
 
-        /* قسم Redbubble الجديد */
+        /* قسم Redbubble */
         .redbubble-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
-            margin-bottom: 60px;
+            margin-bottom: 80px;
         }
 
         .redbubble-card {
@@ -306,6 +307,68 @@
 
         .redbubble-btn:hover {
             background: #6b5548;
+        }
+
+        /* قسم Pinterest الجديد */
+        .pinterest-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .pinterest-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .pinterest-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .pinterest-card i {
+            font-size: 2.5rem;
+            color: #e60023;
+            margin-bottom: 15px;
+        }
+
+        .pinterest-card h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #3d3d3d;
+            margin-bottom: 8px;
+        }
+
+        .pinterest-card p {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .pinterest-btn {
+            display: inline-block;
+            background: #e60023;
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .pinterest-btn:hover {
+            background: #b8001c;
         }
 
         footer {
@@ -382,7 +445,6 @@
         <!-- قسم TikTok -->
         <div class="section-title">TIK-TOK</div>
         <div class="projects-grid">
-
             <div class="project-card">
                 <div class="tiktok-embed-wrap">
                     <iframe src="https://www.tiktok.com/player/v1/7520666168617684232?music_info=1&description=1" allow="fullscreen" loading="lazy"></iframe>
@@ -442,14 +504,11 @@
                     </a>
                 </div>
             </div>
-
         </div>
 
-        <!-- قسم Redbubble الجديد -->
+        <!-- قسم Redbubble -->
         <div class="section-title">Redbubble</div>
         <div class="redbubble-grid">
-
-            <!-- المربع الأول -->
             <div class="redbubble-card">
                 <i class="fas fa-tshirt"></i>
                 <h3>تصاميم الملابس</h3>
@@ -457,7 +516,6 @@
                 <a href="https://moustafamersal.redbubble.com/" target="_blank" class="redbubble-btn">زيارة المتجر</a>
             </div>
 
-            <!-- المربع الثاني -->
             <div class="redbubble-card">
                 <i class="fas fa-palette"></i>
                 <h3>أعمال فنية</h3>
@@ -465,14 +523,40 @@
                 <a href="https://moustafamersal.redbubble.com/" target="_blank" class="redbubble-btn">زيارة المتجر</a>
             </div>
 
-            <!-- المربع الثالث -->
             <div class="redbubble-card">
                 <i class="fas fa-star"></i>
                 <h3>أحدث الإصدارات</h3>
                 <p>شاهد أحدث التصاميم التي أضفتها إلى المتجر.</p>
                 <a href="https://moustafamersal.redbubble.com/" target="_blank" class="redbubble-btn">زيارة المتجر</a>
             </div>
+        </div>
 
+        <!-- قسم Pinterest الجديد -->
+        <div class="section-title">Pinterest</div>
+        <div class="pinterest-grid">
+            <!-- المربع الأول: لوحة أو رابط عام -->
+            <div class="pinterest-card">
+                <i class="fab fa-pinterest-p"></i>
+                <h3>لوحة التصاميم</h3>
+                <p>مجموعة من أفضل تصاميمي وأفكاري على Pinterest.</p>
+                <a href="https://www.pinterest.com/sonionclub/beast-mode-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+            </div>
+
+            <!-- المربع الثاني -->
+            <div class="pinterest-card">
+                <i class="fab fa-pinterest-p"></i>
+                <h3>إلهام فني</h3>
+                <p>صور وأفكار ألهمتني في رحلتي الفنية.</p>
+                <a href="https://www.pinterest.com/sonionclub/ancient-egypt-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+            </div>
+
+            <!-- المربع الثالث -->
+            <div class="pinterest-card">
+                <i class="fab fa-pinterest-p"></i>
+                <h3>التيشيرتات</h3>
+                <p>تصاميم تيشيرتات وملابس يمكنك مشاهدتها وحفظها.</p>
+                <a href="https://www.pinterest.com/sonionclub/legendary-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+            </div>
         </div>
 
     </div>
