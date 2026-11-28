@@ -139,7 +139,8 @@
             border-top: 1px solid #e0dbd5;
         }
 
-        .projects-title {
+        /* عناوين الأقسام */
+        .section-title {
             font-size: 1.4rem;
             font-weight: 400;
             color: #8b6f5e;
@@ -149,7 +150,7 @@
             position: relative;
         }
 
-        .projects-title::after {
+        .section-title::after {
             content: '';
             display: block;
             width: 50px;
@@ -158,10 +159,12 @@
             margin: 12px auto 0;
         }
 
+        /* شبكة TikTok */
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 35px;
+            margin-bottom: 80px;
         }
 
         .project-card {
@@ -179,7 +182,6 @@
             box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
         }
 
-        /* إطار الفيديو */
         .tiktok-embed-wrap {
             width: 100%;
             background: #000;
@@ -196,7 +198,6 @@
             border: none;
         }
 
-        /* معلومات المشروع */
         .project-info {
             padding: 18px 20px;
             display: flex;
@@ -224,7 +225,6 @@
             line-height: 1.5;
         }
 
-        /* أيقونة TikTok بجانب المربع */
         .tiktok-icon-link {
             display: inline-flex;
             align-items: center;
@@ -244,6 +244,68 @@
             background: #000;
             color: #fff;
             transform: scale(1.1);
+        }
+
+        /* قسم Redbubble الجديد */
+        .redbubble-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .redbubble-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .redbubble-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .redbubble-card i {
+            font-size: 2.5rem;
+            color: #e04f3c;
+            margin-bottom: 15px;
+        }
+
+        .redbubble-card h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #3d3d3d;
+            margin-bottom: 8px;
+        }
+
+        .redbubble-card p {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        .redbubble-btn {
+            display: inline-block;
+            background: #8b6f5e;
+            color: #fff;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: background 0.3s;
+        }
+
+        .redbubble-btn:hover {
+            background: #6b5548;
         }
 
         footer {
@@ -317,14 +379,13 @@
             </p>
         </div>
 
-        <div class="projects-title">أعمال مختارة</div>
+        <!-- قسم TikTok -->
+        <div class="section-title">TIK-TOK</div>
         <div class="projects-grid">
 
-            <!-- مشروع 1 -->
             <div class="project-card">
                 <div class="tiktok-embed-wrap">
-                    <!-- ⚠️ استبدل "ضع_معرف_الفيديو_هنا" بمعرف فيديو TikTok -->
-                   <iframe src="https://www.tiktok.com/player/v1/7520666168617684232?music_info=1&description=1" allow="fullscreen" loading="lazy"></iframe>
+                    <iframe src="https://www.tiktok.com/player/v1/7520666168617684232?music_info=1&description=1" allow="fullscreen" loading="lazy"></iframe>
                 </div>
                 <div class="project-info">
                     <div class="text-content">
@@ -337,7 +398,6 @@
                 </div>
             </div>
 
-            <!-- مشروع 2 -->
             <div class="project-card">
                 <div class="tiktok-embed-wrap">
                     <iframe src="https://www.tiktok.com/player/v1/7520217878289845511?music_info=1&description=1" allow="fullscreen" loading="lazy"></iframe>
@@ -353,7 +413,6 @@
                 </div>
             </div>
 
-            <!-- مشروع 3 -->
             <div class="project-card">
                 <div class="tiktok-embed-wrap">
                     <iframe src="https://www.tiktok.com/player/v1/7507976525925453064?music_info=1&description=1" allow="fullscreen" loading="lazy"></iframe>
@@ -369,7 +428,6 @@
                 </div>
             </div>
 
-            <!-- مشروع 4 (جديد) -->
             <div class="project-card">
                 <div class="tiktok-embed-wrap">
                     <iframe src="https://www.tiktok.com/player/v1/7501866385220357394?music_info=1&description=1" allow="fullscreen" loading="lazy"></iframe>
@@ -386,6 +444,37 @@
             </div>
 
         </div>
+
+        <!-- قسم Redbubble الجديد -->
+        <div class="section-title">Redbubble</div>
+        <div class="redbubble-grid">
+
+            <!-- المربع الأول -->
+            <div class="redbubble-card">
+                <i class="fas fa-tshirt"></i>
+                <h3>تصاميم الملابس</h3>
+                <p>اكتشف مجموعتي من التيشيرتات والملابس المطبوعة.</p>
+                <a href="https://moustafamersal.redbubble.com/" target="_blank" class="redbubble-btn">زيارة المتجر</a>
+            </div>
+
+            <!-- المربع الثاني -->
+            <div class="redbubble-card">
+                <i class="fas fa-palette"></i>
+                <h3>أعمال فنية</h3>
+                <p>تصاميم فنية أصلية متاحة على منتجات متنوعة.</p>
+                <a href="https://moustafamersal.redbubble.com/" target="_blank" class="redbubble-btn">زيارة المتجر</a>
+            </div>
+
+            <!-- المربع الثالث -->
+            <div class="redbubble-card">
+                <i class="fas fa-star"></i>
+                <h3>أحدث الإصدارات</h3>
+                <p>شاهد أحدث التصاميم التي أضفتها إلى المتجر.</p>
+                <a href="https://moustafamersal.redbubble.com/" target="_blank" class="redbubble-btn">زيارة المتجر</a>
+            </div>
+
+        </div>
+
     </div>
 
     <footer>
