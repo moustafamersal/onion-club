@@ -14,22 +14,37 @@
         }
 
         body {
-            background-color: #2a3c34; /* خلفية خضراء غامقة (Forest Green) */
+            background-color: #2a3c34; /* خلفية خضراء غامقة */
             color: #f4f1eb;
             font-family: 'Open Sans', sans-serif;
             line-height: 1.7;
         }
 
-        /* الهيدر */
+        /* الهيدر - الآن بخلفية الصورة */
         header {
-            background: linear-gradient(135deg, #345246 0%, #1e3329 100%);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 60px 20px 40px;
-            text-align: center;
             position: relative;
+            /* استخدام صورة onion-shop كخلفية */
+            background-image: url('onion-shop.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 100px 20px; /* زيادة الحشوة عشان الصورة تبان */
+            text-align: center;
+            border-bottom: 4px solid #c8a97e;
+        }
+
+        /* طبقة تعتيم فوق الصورة عشان النص يبان */
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(42, 60, 52, 0.7); /* تعتيم أخضر شفاف */
+            z-index: 1;
         }
 
         .header-content {
+            position: relative;
+            z-index: 2; /* رفع المحتوى فوق الطبقة */
             display: flex;
             align-items: center;
             justify-content: center;
@@ -44,9 +59,10 @@
             height: 160px;
             border-radius: 50%;
             overflow: hidden;
-            border: 4px solid #c8a97e; /* إطار ذهبي */
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 4px solid #c8a97e;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
             flex-shrink: 0;
+            background: #2a3c34;
         }
 
         .profile-pic img {
@@ -58,23 +74,26 @@
 
         .header-text h1 {
             font-family: 'Merriweather', serif;
-            font-size: 2.8rem;
+            font-size: 3rem;
             font-weight: 900;
-            color: #e8e1d5;
+            color: #ffffff;
             margin-bottom: 10px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
         }
 
         .header-text .brand-name {
-            font-size: 1rem;
-            color: #c8a97e; /* ذهبي */
-            letter-spacing: 4px;
+            font-size: 1.1rem;
+            color: #c8a97e;
+            letter-spacing: 5px;
             text-transform: uppercase;
-            font-weight: 600;
+            font-weight: 700;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
         }
 
         /* أيقونات التواصل */
         .social-links {
+            position: relative;
+            z-index: 2;
             margin-top: 30px;
             display: flex;
             justify-content: center;
@@ -89,12 +108,12 @@
             width: 45px;
             height: 45px;
             border-radius: 50%;
-            background: rgba(255, 255, 255, 0.05);
+            background: rgba(0, 0, 0, 0.5);
             color: #c8a97e;
             font-size: 1.2rem;
             text-decoration: none;
             transition: all 0.3s ease;
-            border: 1px solid rgba(200, 169, 126, 0.3);
+            border: 1px solid rgba(200, 169, 126, 0.5);
         }
 
         .social-links a:hover {
@@ -216,9 +235,9 @@
 
         .tiktok-icon-link:hover { background: #c8a97e; color: #1e3329; }
 
-        /* كارت Redbubble - ألوان بني وبيج */
+        /* كارت Redbubble */
         .redbubble-card {
-            background: #6a4f42; /* بني محروق */
+            background: #6a4f42;
             border-radius: 20px;
             padding: 40px 20px;
             text-align: center;
@@ -237,8 +256,8 @@
 
         .redbubble-btn {
             display: inline-block;
-            background: #e8cfa5; /* بيج/ذهبي */
-            color: #2a3c34; /* نص غامق */
+            background: #e8cfa5;
+            color: #2a3c34;
             padding: 12px 30px;
             border-radius: 30px;
             text-decoration: none;
@@ -249,9 +268,9 @@
 
         .redbubble-btn:hover { background: #f4f1eb; }
 
-        /* كارت Pinterest - ألوان أخضر فاتح وبيج */
+        /* كارت Pinterest */
         .pinterest-card {
-            background: #4d6b5b; /* أخضر زيتي */
+            background: #4d6b5b;
             border-radius: 20px;
             overflow: hidden;
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
@@ -316,9 +335,10 @@
         footer .footer-social a:hover { color: #fff; }
 
         @media (max-width: 600px) {
+            header { padding: 60px 15px; }
             .header-content { flex-direction: column; gap: 20px; }
             .header-text { text-align: center; }
-            .header-text h1 { font-size: 2rem; }
+            .header-text h1 { font-size: 2.2rem; }
             .profile-pic { width: 130px; height: 130px; }
             .container { padding: 40px 15px; }
             .tiktok-embed-wrap iframe { height: 350px; }
