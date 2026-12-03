@@ -18,38 +18,33 @@
             color: #f4f1eb;
             font-family: 'Open Sans', sans-serif;
             line-height: 1.7;
-            /* إضافة مسافة من فوق عشان الهيدر الثابت ميغطاش المحتوى */
-            padding-top: 250px; /* تقريباً نفس ارتفاع الهيدر */
+            padding-top: 250px; /* مسافة الهيدر الثابت */
         }
 
         /* ========================================= */
         /* الهيدر الثابت مع ظل */
         /* ========================================= */
         header {
-            position: fixed; /* تثبيت الهيدر */
+            position: fixed;
             top: 0;
             left: 0;
             width: 100%;
-            z-index: 1000; /* عشان يبقى فوق كل حاجة */
-            
+            z-index: 1000;
             background-image: url('onion-shop.png');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            padding: 40px 20px; /* تقليل الحشوة شوية عشان ميبقاش ضخم */
+            padding: 40px 20px;
             text-align: center;
             border-bottom: 4px solid #c8a97e;
-            
-            /* الظل اللي بيدي إحساس إنه طاير */
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
         }
 
-        /* طبقة تعتيم فوق الصورة عشان النص يبان */
         header::before {
             content: '';
             position: absolute;
             top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(42, 60, 52, 0.85); /* تعتيم أعلى شوية عشان وضوح النص مع الظل */
+            background: rgba(42, 60, 52, 0.85);
             z-index: 1;
         }
 
@@ -66,7 +61,7 @@
         }
 
         .profile-pic {
-            width: 120px; /* تصغير الصورة شوية عشان الهيدر ميبقاش عالي أوي */
+            width: 120px;
             height: 120px;
             border-radius: 50%;
             overflow: hidden;
@@ -101,7 +96,6 @@
             text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
         }
 
-        /* أيقونات التواصل */
         .social-links {
             position: relative;
             z-index: 2;
@@ -136,22 +130,37 @@
         .container {
             max-width: 1100px;
             margin: 0 auto;
-            padding: 40px 20px; /* مسافة من فوق */
+            padding: 40px 20px;
         }
 
         /* ========================================= */
-        /* المستطيل: بني + شفافية + ضبابية */
+        /* قسم النبذة (مع صورة onion-shop خلف المستطيل) */
         /* ========================================= */
+        .intro-section {
+            position: relative;
+            max-width: 950px;
+            margin: 0 auto 70px;
+            border-radius: 20px;
+            overflow: hidden; /* عشان الصورة متخرجش عن الحواف الدائرية */
+            
+            /* ⚠️ هنا الصورة اللي ورا المستطيل (حالياً onion-shop.png) */
+            background-image: url('onion-shop.png'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed; /* تأثير Parallax خفيف */
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        /* المستطيل البني الشفاف */
         .intro {
-            background: rgba(106, 79, 66, 0.6); /* بني محروق مع شفافية 60% */
-            backdrop-filter: blur(12px); /* تأثير الضبابية */
-            -webkit-backdrop-filter: blur(12px); /* لدعم متصفح سفاري */
-            border: 1px solid rgba(255, 255, 255, 0.1); /* إطار خفيف */
+            background: rgba(106, 79, 66, 0.75); /* بني مع شفافية 75% */
+            backdrop-filter: blur(15px); /* ضبابية قوية */
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: 20px;
             padding: 50px;
-            max-width: 900px;
-            margin: 0 auto 70px;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            width: 100%;
+            height: 100%;
         }
 
         /* العنوان الإنجليزي - شمال */
@@ -164,7 +173,6 @@
             direction: ltr;
         }
 
-        /* النص الإنجليزي - شمال + جستفاي */
         .intro-en {
             font-size: 1.05rem;
             color: #f4f1eb;
@@ -185,7 +193,6 @@
             direction: rtl;
         }
 
-        /* النص العربي - يمين + جستفاي */
         .intro-ar {
             font-size: 1.05rem;
             color: #f4f1eb;
@@ -329,7 +336,7 @@
         footer .footer-social a:hover { color: #fff; }
 
         @media (max-width: 600px) {
-            body { padding-top: 200px; } /* تقليل المسافة على الموبايل */
+            body { padding-top: 200px; }
             header { padding: 30px 15px; }
             .header-content { flex-direction: column; gap: 15px; }
             .header-text { text-align: center; }
@@ -338,6 +345,7 @@
             .container { padding: 20px 15px; }
             .tiktok-embed-wrap iframe { height: 350px; }
             .intro { padding: 25px; }
+            .intro-section { background-attachment: scroll; } /* إلغاء الفيكس على الموبايل */
         }
     </style>
 </head>
@@ -363,17 +371,20 @@
     </header>
 
     <div class="container">
-        <!-- المستطيل: بني + شفافية + ضبابية -->
-        <div class="intro">
-            <h3 class="en-title">About Me:</h3>
-            <p class="intro-en">
-                Egyptian graphic designer specializing in T-shirt and apparel design. My artistic journey began over 10 years ago, during which I've created 200+ designs reaching more than 20 countries worldwide.
-            </p>
-            
-            <h3 class="ar-title">نبذة عني:</h3>
-            <p class="intro-ar">
-                مصمم جرافيك مصري متخصص في تصميم التيشيرتات والملابس. بدأت رحلتي الفنية منذ أكثر من 10 سنوات، أنجزت خلالها أكثر من 200 تصميم وصلت إلى أكثر من 20 دولة حول العالم.
-            </p>
+        
+        <!-- قسم النبذة (مع صورة onion-shop ورا المستطيل) -->
+        <div class="intro-section">
+            <div class="intro">
+                <h3 class="en-title">About Me:</h3>
+                <p class="intro-en">
+                    Egyptian graphic designer specializing in T-shirt and apparel design. My artistic journey began over 10 years ago, during which I've created 200+ designs reaching more than 20 countries worldwide.
+                </p>
+                
+                <h3 class="ar-title">نبذة عني:</h3>
+                <p class="intro-ar">
+                    مصمم جرافيك مصري متخصص في تصميم التيشيرتات والملابس. بدأت رحلتي الفنية منذ أكثر من 10 سنوات، أنجزت خلالها أكثر من 200 تصميم وصلت إلى أكثر من 20 دولة حول العالم.
+                </p>
+            </div>
         </div>
 
         <!-- TikTok -->
