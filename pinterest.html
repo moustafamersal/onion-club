@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Collections | Moustafa Mersal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #2a3c34; color: #f4f1eb; font-family: 'Open Sans', sans-serif; line-height: 1.7; }
+        
+        /* الهيدر البسيط */
+        header { background: #1e2b24; padding: 30px 20px; text-align: center; border-bottom: 2px solid #c8a97e; }
+        header h1 { font-family: 'Merriweather', serif; color: #c8a97e; font-size: 2rem; margin-bottom: 10px; }
+        .back-btn { display: inline-block; background: #c8a97e; color: #2a3c34; padding: 10px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: 0.3s; margin-top: 10px; }
+        .back-btn:hover { background: #e8d8bc; }
+        
+        .container { max-width: 1100px; margin: 0 auto; padding: 50px 20px; }
+        .section-title { font-family: 'Merriweather', serif; font-size: 1.8rem; font-weight: 700; color: #c8a97e; text-align: center; margin-bottom: 40px; }
+        
+        /* شبكة الكروت */
+        .pinterest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        
+        .pinterest-card { background: #4d6b5b; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); transition: transform 0.3s; display: flex; flex-direction: column; border: 1px solid rgba(255,255,255,0.05); }
+        .pinterest-card:hover { transform: translateY(-5px); }
+        .pinterest-card img { width: 100%; height: 220px; object-fit: cover; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        
+        .pinterest-card-content { padding: 25px 20px; display: flex; flex-direction: column; align-items: center; flex: 1; }
+        .pinterest-card-content h3 { font-family: 'Merriweather', serif; color: #f4f1eb; font-size: 1.1rem; margin-bottom: 10px; text-align: center; }
+        .pinterest-card-content p { color: #b5c9bd; font-size: 0.9rem; margin-bottom: 20px; text-align: center; flex: 1; }
+        
+        .pinterest-btn { display: inline-block; background: #c8a97e; color: #2a3c34; padding: 10px 25px; border-radius: 30px; text-decoration: none; font-weight: 700; font-size: 0.9rem; transition: 0.3s; }
+        .pinterest-btn:hover { background: #e8d8bc; }
+        
+        footer { background: #1e2b24; color: #a3b1a8; text-align: center; padding: 30px 20px; margin-top: 60px; border-top: 1px solid rgba(255,255,255,0.05); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pinterest Collections</h1>
+        <p>تصاميم ومجموعات Onion Club Brand</p>
+        <!-- زرار الرجوع للصفحة الرئيسية -->
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-right"></i> العودة للصفحة الرئيسية</a>
+    </header>
+
+    <div class="container">
+        <div class="pinterest-grid">
+            
+            <div class="pinterest-card">
+                <img src="beast-mode-collection.png" alt="Beast Mode Collection">
+                <div class="pinterest-card-content">
+                    <h3>Beast Mode Collection</h3>
+                    <p>مجموعة تصاميم Beast Mode على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/beast-mode-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+            <div class="pinterest-card">
+                <img src="landmarks-collection.png" alt="Landmarks Collection">
+                <div class="pinterest-card-content">
+                    <h3>Landmarks Collection</h3>
+                    <p>مجموعة تصاميم Landmarks على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/landmarks-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+            <div class="pinterest-card">
+                <img src="moody-collection.png" alt="Moody Collection">
+                <div class="pinterest-card-content">
+                    <h3>Moody Collection</h3>
+                    <p>مجموعة تصاميم Moody على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/moody-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+            <div class="pinterest-card">
+                <img src="sci-fi-collection.png" alt="Sci-Fi Collection">
+                <div class="pinterest-card-content">
+                    <h3>Sci-Fi Collection</h3>
+                    <p>مجموعة تصاميم Sci-Fi على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/sci-fi-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+            <div class="pinterest-card">
+                <img src="royalty-collection.png" alt="Royalty Collection">
+                <div class="pinterest-card-content">
+                    <h3>Royalty Collection</h3>
+                    <p>مجموعة تصاميم Royalty على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/royalty-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+            <div class="pinterest-card">
+                <img src="celebration-collection.png" alt="Celebration Collection">
+                <div class="pinterest-card-content">
+                    <h3>Celebration Collection</h3>
+                    <p>مجموعة تصاميم Celebration على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/celebration-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+            <div class="pinterest-card">
+                <img src="legendary-collection.png" alt="Legendary Collection">
+                <div class="pinterest-card-content">
+                    <h3>Legendary Collection</h3>
+                    <p>مجموعة تصاميم Legendary على Pinterest.</p>
+                    <a href="https://www.pinterest.com/sonionclub/legendary-collection/" target="_blank" class="pinterest-btn">زيارة اللوحة</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Moustafa Mersal. جميع الحقوق محفوظة.
+    </footer>
+
+</body>
+</html>
