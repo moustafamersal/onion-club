@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Moustafa Mersal | Onion Club Brand</title>
+    <title>Onion Club Brand | Moustafa Mersal</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     <style>
@@ -14,37 +14,36 @@
         }
 
         body {
-            background-color: #2a3c34; /* خلفية خضراء غامقة */
+            background-color: #2a3c34; /* خلفية خضراء غامقة (ستايل التصميم) */
             color: #f4f1eb;
             font-family: 'Open Sans', sans-serif;
             line-height: 1.7;
         }
 
-        /* الهيدر - الآن بخلفية الصورة */
+        /* الهيدر - بخلفية الصورة */
         header {
             position: relative;
-            /* استخدام صورة onion-shop كخلفية */
             background-image: url('onion-shop.png');
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            padding: 100px 20px; /* زيادة الحشوة عشان الصورة تبان */
+            padding: 100px 20px;
             text-align: center;
             border-bottom: 4px solid #c8a97e;
         }
 
-        /* طبقة تعتيم فوق الصورة عشان النص يبان */
+        /* طبقة تعتيم فوق الصورة */
         header::before {
             content: '';
             position: absolute;
             top: 0; left: 0; right: 0; bottom: 0;
-            background: rgba(42, 60, 52, 0.7); /* تعتيم أخضر شفاف */
+            background: rgba(42, 60, 52, 0.7);
             z-index: 1;
         }
 
         .header-content {
             position: relative;
-            z-index: 2; /* رفع المحتوى فوق الطبقة */
+            z-index: 2;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -128,34 +127,63 @@
             padding: 60px 20px;
         }
 
-        /* المقدمة */
+        /* ========================================= */
+        /* المستطيل: بني + شفافية + ضبابية */
+        /* ========================================= */
         .intro {
-            text-align: center;
-            max-width: 800px;
-            margin: 0 auto 70px;
-            background: #345246;
-            padding: 40px;
+            background: rgba(106, 79, 66, 0.6); /* بني محروق مع شفافية 60% */
+            backdrop-filter: blur(12px); /* تأثير الضبابية */
+            -webkit-backdrop-filter: blur(12px); /* لدعم متصفح سفاري */
+            border: 1px solid rgba(255, 255, 255, 0.1); /* إطار خفيف */
             border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-            border: 1px solid rgba(255,255,255,0.05);
+            padding: 50px;
+            max-width: 900px;
+            margin: 0 auto 70px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
         }
 
-        .intro h2 {
+        /* العنوان الإنجليزي - شمال */
+        .intro h3.en-title {
             font-family: 'Merriweather', serif;
-            font-size: 2rem;
-            color: #c8a97e;
-            margin-bottom: 20px;
-        }
-
-        .intro-en, .intro-ar {
-            font-size: 1.05rem;
-            color: #d1d8d4;
+            font-size: 1.4rem;
+            color: #e8cfa5;
             margin-bottom: 15px;
-            line-height: 1.8;
+            text-align: left;
+            direction: ltr;
         }
 
-        .intro-en { direction: ltr; }
-        .intro-ar { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 15px; }
+        /* النص الإنجليزي - شمال + جستفاي */
+        .intro-en {
+            font-size: 1.05rem;
+            color: #f4f1eb;
+            margin-bottom: 35px;
+            line-height: 1.9;
+            text-align: justify;
+            text-align-last: left;
+            direction: ltr;
+        }
+
+        /* العنوان العربي - يمين */
+        .intro h3.ar-title {
+            font-family: 'Merriweather', serif;
+            font-size: 1.4rem;
+            color: #e8cfa5;
+            margin-bottom: 15px;
+            text-align: right;
+            direction: rtl;
+        }
+
+        /* النص العربي - يمين + جستفاي */
+        .intro-ar {
+            font-size: 1.05rem;
+            color: #f4f1eb;
+            line-height: 1.9;
+            text-align: justify;
+            text-align-last: right;
+            direction: rtl;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+        }
 
         /* عناوين الأقسام */
         .section-title {
@@ -180,7 +208,7 @@
         }
 
         /* شبكات الكروت */
-        .projects-grid, .redbubble-grid, .pinterest-grid {
+        .projects-grid, .redbubble-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
@@ -268,52 +296,6 @@
 
         .redbubble-btn:hover { background: #f4f1eb; }
 
-        /* كارت Pinterest */
-        .pinterest-card {
-            background: #4d6b5b;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-            transition: transform 0.3s;
-            display: flex;
-            flex-direction: column;
-            border: 1px solid rgba(255,255,255,0.05);
-        }
-
-        .pinterest-card:hover { transform: translateY(-5px); }
-
-        .pinterest-card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-        }
-
-        .pinterest-card-content {
-            padding: 25px 20px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            flex: 1;
-        }
-
-        .pinterest-card-content h3 { font-family: 'Merriweather', serif; color: #f4f1eb; font-size: 1.1rem; margin-bottom: 10px; }
-        .pinterest-card-content p { color: #b5c9bd; font-size: 0.9rem; margin-bottom: 20px; text-align: center; flex: 1; }
-
-        .pinterest-btn {
-            display: inline-block;
-            background: #c8a97e;
-            color: #2a3c34;
-            padding: 10px 25px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.9rem;
-            transition: 0.3s;
-        }
-
-        .pinterest-btn:hover { background: #e8d8bc; }
-
         /* الفوتر */
         footer {
             background: #1e2b24;
@@ -354,8 +336,10 @@
                 <img src="profile-pic.jpeg" alt="Moustafa Mersal">
             </div>
             <div class="header-text">
-                <h1>Moustafa Mersal</h1>
-                <div class="brand-name">Onion Club Brand</div>
+                <!-- الاسم الكبير أصبح Onion Club Brand -->
+                <h1>Onion Club Brand</h1>
+                <!-- الاسم الشخصي أصبح الخط الصغير -->
+                <div class="brand-name">Moustafa Mersal</div>
             </div>
         </div>
 
@@ -368,11 +352,16 @@
     </header>
 
     <div class="container">
+        <!-- المستطيل: بني + شفافية + ضبابية -->
         <div class="intro">
-            <h2>Moustafa Mersal</h2>
+            <!-- عنوان إنجليزي من الشمال -->
+            <h3 class="en-title">About Me:</h3>
             <p class="intro-en">
                 Egyptian graphic designer specializing in T-shirt and apparel design. My artistic journey began over 10 years ago, during which I've created 200+ designs reaching more than 20 countries worldwide.
             </p>
+            
+            <!-- عنوان عربي من اليمين -->
+            <h3 class="ar-title">نبذة عني:</h3>
             <p class="intro-ar">
                 مصمم جرافيك مصري متخصص في تصميم التيشيرتات والملابس. بدأت رحلتي الفنية منذ أكثر من 10 سنوات، أنجزت خلالها أكثر من 200 تصميم وصلت إلى أكثر من 20 دولة حول العالم.
             </p>
@@ -468,13 +457,13 @@
         </div>
 
         <!-- لينك صفحة Pinterest -->
-<div class="section-title">Pinterest</div>
-<div style="text-align: center; margin-bottom: 60px;">
-    <p style="color: #d1d8d4; margin-bottom: 20px; font-size: 1.1rem;">استكشف كل مجموعاتي وتصاميمي على Pinterest.</p>
-    <a href="pinterest.html" style="display: inline-block; background: #e60023; color: #fff; padding: 15px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1rem; transition: 0.3s; box-shadow: 0 5px 15px rgba(230, 0, 35, 0.3);">
-        <i class="fab fa-pinterest-p" style="margin-left: 8px;"></i> زيارة معرض Pinterest
-    </a>
-</div>
+        <div class="section-title">Pinterest</div>
+        <div style="text-align: center; margin-bottom: 60px;">
+            <p style="color: #d1d8d4; margin-bottom: 20px; font-size: 1.1rem;">استكشف كل مجموعاتي وتصاميمي على Pinterest.</p>
+            <a href="pinterest.html" style="display: inline-block; background: #e60023; color: #fff; padding: 15px 40px; border-radius: 30px; text-decoration: none; font-weight: bold; font-size: 1.1rem; transition: 0.3s; box-shadow: 0 5px 15px rgba(230, 0, 35, 0.3);">
+                <i class="fab fa-pinterest-p" style="margin-left: 8px;"></i> زيارة معرض Pinterest
+            </a>
+        </div>
 
     </div>
 
